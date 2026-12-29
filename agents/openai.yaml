@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信口述输入"
+  short_description: "每次启动先输入微信聊天窗口名称，转发本人新消息，回答后继续监听"
+  default_prompt: "使用 $wechat-dictation 开启微信口述输入，先让我输入这次要监听的微信独立聊天窗口名称，再通过 codex queue 将我新发的最新文字提交到当前会话，每次回答后继续监听，直到我明确要求停止。"
